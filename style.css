@@ -39,3 +39,7 @@ li { margin: .3rem 0; }
 .card h2 { margin-top: 0; }
 .muted { color: var(--muted); }
 footer { border-top: 1px solid var(--line); padding: 1.2rem 0 2.5rem; color: var(--muted); font-size: .93rem; }
+.game { display: flex; gap: 1rem; align-items: flex-start; }
+.game img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+.game h2 { margin: 0 0 .2rem; }
+.game p { margin: .2rem 0; }
